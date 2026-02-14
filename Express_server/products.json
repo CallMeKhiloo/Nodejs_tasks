@@ -1,0 +1,9 @@
+[
+  { "id": 1, "name": "camera", "quantity": 0, "category": "General" },
+  { "id": 2, "name": "aaa", "quantity": 1, "category": "important" },
+  { "id": 3, "name": "bbb", "quantity": 3, "category": "urgent" },
+  { "id": 4, "name": "laptop", "quantity": 1, "category": "General" },
+  { "name": "4", "quantity": 3, "category": "General", "id": 5 },
+  { "name": "new name", "quantity": 3, "category": "new category", "id": 7 },
+  { "name": "32432", "quantity": 1, "category": "General", "id": 8 }
+]

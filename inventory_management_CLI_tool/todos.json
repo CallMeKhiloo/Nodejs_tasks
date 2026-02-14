@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "New Todo", "quantity": 0, "category": "General" },
+  { "id": 2, "name": "aaa", "quantity": 1, "category": "important" },
+  { "id": 3, "name": "bbb", "quantity": 3, "category": "urgent" },
+  { "id": 4, "name": "laptop", "quantity": 1, "category": "General" }
+]
